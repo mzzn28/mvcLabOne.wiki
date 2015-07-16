@@ -1,4 +1,4 @@
-Welcome to the mvcLabOne wiki!
+## Welcome to the mvcLabOne wiki!
 
 1. Class homecontroller function 'actionresult index'
 1. 62895
