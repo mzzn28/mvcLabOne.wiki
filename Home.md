@@ -1,5 +1,30 @@
 ## Welcome to the mvcLabOne wiki!
 
-1. Class homecontroller function 'actionresult index'
-1. port:62895
-1. same home controller class has function call about and contact. 
+# Part-1
+
+Q:What	method	in	what	class	gets	called	when	you	run	your	application	and	it	displays	its firstpage?
+
+Ans: Class homecontroller function 'actionresult index'
+
+Q:What	port	is	your	application	running	on?
+
+Ans: port:62895
+
+Q:What	methods	get	called	when	you	click	on	the	“About”	and	“Contact	menu	items?
+
+Ans: same home controller class has function call about and contact. 
+
+# Part 2
+
+Q: Explain	the	Default	route	in an	MVC	application	(controller,	action,	id).	Give	an	example controller name,action	name and a parameter.
+
+Ans:Home, Index, id
+
+Q: What	are	the	default	Controller	and	Action?
+
+Ans: Home, Index
+
+Q: What	are	two	different	ways	to	reach	action	methods	with	two	or	more	parameters? Describe	how	you	would	use	each.
+
+Ans: You can pass as query string in url like "HelloWorld/Welcome?name=Scott&numtimes=4" or You may make a route for that action in RouteConfig file and access like a directory.
+
