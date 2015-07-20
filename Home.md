@@ -37,3 +37,19 @@ Ans: Shared view is the the view that is shared across other views, in this part
 Q: What is the View Bag?
 
 Q: What	does	the	@Html	directive	do?	What does the ActionLink method generate in your page?
+
+# Part Four:
+
+Q. What	is a DBContext<Movie>?	(use	the	C#	names	“generics”	and	“collection”)
+
+
+Q. What	is	the	{get;	set;	}	syntax,	and	what	does	it	do?
+
+
+Part Five:
+
+Q. How	does	your	DBContext	derived	class	find	the	database?
+
+Q. Where	are	ConnectionStrings	stored?
+
+Q. What	is	the	format	for	a	connection	string?
