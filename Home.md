@@ -42,11 +42,11 @@ Q: What	does	the	@Html	directive	do?	What does the ActionLink method generate in
 
 Q. What	is a DBContext<Movie>?	(use	the	C#	names	“generics”	and	“collection”)
 
-
+Ans: its an class of entity frame work and we make child class of DBContext and will be used to manage our data objects during different operation in database like insert, update, delete etc.
 
 Q. What	is	the	{get;	set;	}	syntax,	and	what	does	it	do?
 
-It usually help to set and retrieve the values of different properties of an object for any class and 'movie' in this case. You may access even the private variables of a classthrough getter and setter.
+Ans:It usually help to set and retrieve the values of different properties of an object for any class and 'movie' in this case. You may access even the private variables of a class through getter and setter.
 
 #Part Five:
 
