@@ -32,6 +32,8 @@ Ans: You can pass as query string in url like "HelloWorld/Welcome?name=Scott&num
 
 Q:What	is a shared view? Which	shared	view	are	you	using	in	your	application?
 
+Ans: Shared view is the the view that is shared across other views, in this particular example layout.cshtml and error.cshtml are shared views.
+
 Q: What is the View Bag?
 
 Q: What	does	the	@Html	directive	do?	What does the ActionLink method generate in your page?
