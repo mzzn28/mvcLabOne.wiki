@@ -61,3 +61,16 @@ Ans: in web.config file
 Q. What	is	the	format	for	a	connection	string?
 
 Ans: name = "Con str name" providerName="System.Data.SqlClient" Connection string= "Data Source='DB Name, location/path';  Integrated Security=True; "
+
+#Part Six:
+Q. What	file	handles	validation	for	numbers	in	this	application?
+
+Ans:
+
+Q. What	is	the	razor	directive	to	repeat	each	movie?
+
+Ans: @foreach (var item in Model) { }
+
+Q. In	what	folder	is	your	database	stored?
+
+Ans: App_Data
