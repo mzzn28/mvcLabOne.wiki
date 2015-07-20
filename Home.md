@@ -40,9 +40,9 @@ Q: What	does	the	@Html	directive	do?	What does the ActionLink method generate in
 
 # Part Four:
 
-Q. What	is a DBContext<Movie>?	(use	the	C#	names	“generics”	and	“collection”)
+Q. What	is a DBSet<Movie>?	(use	the	C#	names	“generics”	and	“collection”)
 
-Ans: its an class of entity frame work and we make child class of DBContext and will be used to manage our data objects during different operation in database like insert, update, delete etc.
+Ans: its a generic  collection type of entity frame work  and will be used to hold our data objects during different operation in database like insert, update, delete etc.
 
 Q. What	is	the	{get;	set;	}	syntax,	and	what	does	it	do?
 
