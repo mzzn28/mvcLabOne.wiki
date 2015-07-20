@@ -36,6 +36,8 @@ Ans: Shared view is the the view that is shared across other views, in this part
 
 Q: What is the View Bag?
 
+Ans: its an object used to pass data from a controller to a view also It allows an object to have properties dynamically added to it. 
+
 Q: What	does	the	@Html	directive	do?	What does the ActionLink method generate in your page?
 
 # Part Four:
