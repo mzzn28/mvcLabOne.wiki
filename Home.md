@@ -28,3 +28,10 @@ Q: What	are	two	different	ways	to	reach	action	methods	with	two	or	more	paramete
 
 Ans: You can pass as query string in url like "HelloWorld/Welcome?name=Scott&numtimes=4" or You may make a route for that action in RouteConfig file and access like a directory.
 
+# Part 3
+
+Q:What	is a shared view? Which	shared	view	are	you	using	in	your	application?
+
+Q: What is the View Bag?
+
+Q: What	does	the	@Html	directive	do?	What does the ActionLink method generate in your page?
