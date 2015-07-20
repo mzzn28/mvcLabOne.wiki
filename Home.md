@@ -59,4 +59,5 @@ Q. Where	are	ConnectionStrings	stored?
 Ans: in web.config file
 
 Q. What	is	the	format	for	a	connection	string?
-Connection string= "Data Source='DB Name'; ; Integrated Security=True; "
+
+Ans: Connection string= "Data Source='DB Name'; ; Integrated Security=True; "
