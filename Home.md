@@ -60,4 +60,4 @@ Ans: in web.config file
 
 Q. What	is	the	format	for	a	connection	string?
 
-Ans: name = "Con str name" providerName="System.Data.SqlClient" Connection string= "Data Source='DB Name';  Integrated Security=True; "
+Ans: name = "Con str name" providerName="System.Data.SqlClient" Connection string= "Data Source='DB Name, location/path';  Integrated Security=True; "
