@@ -46,7 +46,7 @@ Ans: its an class of entity frame work and we make child class of DBContext and 
 
 Q. What	is	the	{get;	set;	}	syntax,	and	what	does	it	do?
 
-Ans:It usually help to set and retrieve the values of different properties of an object for any class and 'movie' in this case. You may access even the private variables of a class through getter and setter.
+Ans:It usually help to set and retrieve the values of different properties of an object for any class and 'movie' in this case, also called object initializers. You may access even the private variables of a class through getter and setter.
 
 #Part Five:
 
