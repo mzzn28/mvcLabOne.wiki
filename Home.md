@@ -56,4 +56,6 @@ Q. How	does	your	DBContext	derived	class	find	the	database?
 
 Q. Where	are	ConnectionStrings	stored?
 
+Ans: in web.config file
+
 Q. What	is	the	format	for	a	connection	string?
