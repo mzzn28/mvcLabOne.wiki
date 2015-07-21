@@ -79,11 +79,11 @@ Ans: App_Data
 
 Q.Which	HTTP verb is used to load the Edit form?
 
-Ans:  public ActionResult Edit(int? id);
+Ans:  public ActionResult Edit(int? id); using the http get method(by default)
 
 Q. Which HTTP verb is used to store updates?
 
-Ans:  public ActionResult Edit([Bind(Include = "ID,Title,ReleaseDate,Genre,Price")] Movie movie);
+Ans:  public ActionResult Edit([Bind(Include = "ID,Title,ReleaseDate,Genre,Price")] Movie movie); using the http post method.
 
 Q. Name	4 Razor	directives that	can help build a form to edit an item in your model. Describe what each	of them	do.
 
