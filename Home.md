@@ -91,3 +91,11 @@ Q. Name	4 Razor	directives that	can help build a form to edit an item in your mo
 2. validatemessagefor: pop up message if input not valid
 3. labelfor: display label
 4. beginform : start the form
+
+#Part Eight:
+
+Q. Does	the	Search	function	us	a	Get	or	a	Post?	Why?
+
+Q. How	does	the	controller	filter	the	movie	results?
+
+Q. How	does	the	controller	know	if	the	user	just	pressed	search	(or	looking	at	all	the	movies)?
