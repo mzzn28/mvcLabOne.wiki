@@ -87,7 +87,7 @@ Ans:  public ActionResult Edit([Bind(Include = "ID,Title,ReleaseDate,Genre,Price
 
 Q. Name	4 Razor	directives that	can help build a form to edit an item in your model. Describe what each	of them	do.
 
-1. editfor
-2. validatemessagefor
-3. labelfor
-4. beginform 
+1. editfor: create input box
+2. validatemessagefor: pop up message if input not valid
+3. labelfor: display label
+4. beginform : start the form
