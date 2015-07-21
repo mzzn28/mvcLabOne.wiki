@@ -74,3 +74,20 @@ Ans: @foreach (var item in Model) { }
 Q. In	what	folder	is	your	database	stored?
 
 Ans: App_Data
+
+#Part Seven:
+
+Q.Which	HTTP verb is used to load the Edit form?
+
+Ans:  public ActionResult Edit(int? id);
+
+Q. Which HTTP verb is used to store updates?
+
+Ans:  public ActionResult Edit([Bind(Include = "ID,Title,ReleaseDate,Genre,Price")] Movie movie);
+
+Q. Name	4 Razor	directives that	can help build a form to edit an item in your model. Describe what each	of them	do.
+
+1. editfor
+2. validatemessagefor
+3. labelfor
+4. beginform 
