@@ -94,8 +94,12 @@ Q. Name	4 Razor	directives that	can help build a form to edit an item in your mo
 
 #Part Eight:
 
-Q. Does	the	Search	function	us	a	Get	or	a	Post?	Why?
+Q. Does	the	Search	function	use	a	Get	or	a	Post?	Why?
+
+Ans:get method is used as we are not modifying any information just filtering data.
 
 Q. How	does	the	controller	filter	the	movie	results?
+
+Ans: 
 
 Q. How	does	the	controller	know	if	the	user	just	pressed	search	(or	looking	at	all	the	movies)?
