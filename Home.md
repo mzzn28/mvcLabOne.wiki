@@ -100,6 +100,8 @@ Ans:get method is used as we are not modifying any information just filtering da
 
 Q. How	does	the	controller	filter	the	movie	results?
 
-Ans: 
+Ans: 1st selecting genre from drop down list, then searching the movie that contain the input string and match with genre. 
 
 Q. How	does	the	controller	know	if	the	user	just	pressed	search	(or	looking	at	all	the	movies)?
+
+Ans: we have added an html directive beginform and html tag input that is going to submit the string to our controller where it will be processed.
